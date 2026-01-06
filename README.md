@@ -3,10 +3,10 @@ Repository créer pour le développement d'une application mobile pour aider les
 
 # Equipe 
 Ce projet a été réalisé par :
-* PINI MPANZA KEVIN
-* BUKASA SHIMATU JUNIOR
-* MUKENDI MULU JOEL
 * NGANDU KASHINDA FRANCK
+* BUKASA SHIMATU JUNIOR
+* PINI MPANZA KEVIN
+* MUKENDI MULU JOEL
 * LOLONGA EPANDA ROGER
 # dépôt github 
 
