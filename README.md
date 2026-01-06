@@ -1,5 +1,5 @@
 # Tp_mobile2
-Repository créer pour le développement d'une application mobile pour aider les gérants des pharmacies à enregistrer leurs des produits afin d'assurer la traçabilité.
+Repository créer pour le développement d'une application mobile pour la gestion des produits d'une boutique.
 
 # Equipe 
 Ce projet a été réalisé par :
@@ -11,3 +11,4 @@ Ce projet a été réalisé par :
 # Dépôt github 
 
 Disponibilité du dépôt sur ce lien :
+https://github.com/Franck-Nk/Tp_mobile2
