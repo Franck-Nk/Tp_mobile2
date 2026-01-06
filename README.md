@@ -8,6 +8,6 @@ Ce projet a été réalisé par :
 * PINI MPANZA KEVIN
 * MUKENDI MULU JOEL
 * LOLONGA EPANDA ROGER
-# dépôt github 
+# Dépôt github 
 
-Disponibilité sur ce lien :
+Disponibilité du dépôt sur ce lien :
